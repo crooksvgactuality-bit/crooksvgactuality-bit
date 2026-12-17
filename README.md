@@ -1,16 +1,17 @@
-## Hi there 👋
+# Ryan Hou · 侯仁杰
 
-<!--
-**crooksvgactuality-bit/crooksvgactuality-bit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+东华大学艺术与科技专业。做 AI 产品原型、交互设计和游戏玩法，把概念做成可以亲自体验的东西。
 
-Here are some ideas to get you started:
+## 项目展示
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### VUC × PACE｜办公空间与个性化休息推荐
+在六层虚拟办公楼里，用仿真检验休息推荐能不能执行。原型结合合成数据上的个人基线、日程和场地容量生成计划，并把推荐理由展示给使用者。VUC 是空间与行为仿真，PACE 是推荐与交互界面。
+
+[进入 VUC 仿真展示](https://vuc-portfolio.vercel.app/) · [体验 PACE 界面](https://vuc-portfolio.vercel.app/app/)
+
+### 百鬼禁演录｜提线木偶死斗
+用 Godot 4 制作的 2D 物理格斗原型。提线操控、部件拾取与替换共同构成战斗规则，支持单人试演和双人同屏。
+
+---
+
+本页仅用于作品展示。项目源码、提交历史和开发素材不在此发布。
