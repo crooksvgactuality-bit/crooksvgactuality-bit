@@ -1,17 +1,19 @@
-# Ryan Hou · 侯仁杰
+# Ryan
 
-东华大学艺术与科技专业。做 AI 产品原型、交互设计和游戏玩法，把概念做成可以亲自体验的东西。
+I build interactive product prototypes, workplace simulations, and games.
 
-## 项目展示
+## Selected projects
 
-### VUC × PACE｜办公空间与个性化休息推荐
-在六层虚拟办公楼里，用仿真检验休息推荐能不能执行。原型结合合成数据上的个人基线、日程和场地容量生成计划，并把推荐理由展示给使用者。VUC 是空间与行为仿真，PACE 是推荐与交互界面。
+### VUC × PACE — Workplace simulation and personalized break planning
 
-[进入 VUC 仿真展示](https://vuc-portfolio.vercel.app/) · [体验 PACE 界面](https://vuc-portfolio.vercel.app/app/)
+VUC simulates a six-floor office. PACE uses synthetic personal baselines, schedules, and room capacity to suggest breaks and explain each recommendation. The simulation tests whether the plans can actually be carried out.
 
-### 百鬼禁演录｜提线木偶死斗
-用 Godot 4 制作的 2D 物理格斗原型。提线操控、部件拾取与替换共同构成战斗规则，支持单人试演和双人同屏。
+[Explore VUC](https://vuc-portfolio.vercel.app/) · [Try PACE](https://vuc-portfolio.vercel.app/app/)
+
+### Marionette Duel — Physics-based fighting game
+
+A 2D Godot 4 prototype built around puppet controls, swappable parts, and physics-driven combat. It supports solo practice and local two-player matches.
 
 ---
 
-本页仅用于作品展示。项目源码、提交历史和开发素材不在此发布。
+This profile showcases projects and demos. Project source code and development assets are private.
